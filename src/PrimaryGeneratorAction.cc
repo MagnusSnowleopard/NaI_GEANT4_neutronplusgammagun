@@ -160,7 +160,7 @@ namespace NaI
 
         // ---- W disk geometry in chamber-local coordinates ----
         G4double puckRadius        = 0.5 * 25.4 * mm;
-        G4double puckCenterZ       = -3 * mm;
+        G4double puckCenterZ       = 0 * mm;
         G4double puckHalfThickness = 0.5 * 6.0 * mm;
 
         // Beam-facing/front face of the tungsten disk in local coords.
