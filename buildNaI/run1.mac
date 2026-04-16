@@ -17,5 +17,5 @@
 /tracking/verbose 0
 # 
 #
-/run/beamOn 500000
+/run/beamOn 5000000
 # 
